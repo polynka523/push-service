@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: push_service
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: admin
+    password: admin123
+    virtual-host: /
+rabbitmq:
+  queue:
+    name: consumerQueue
+
+vapid:
+  public-key: BKVufjt6CZJEhqGsIo6gPLoPXgZIFKszUeNLwLcUkV-DqA2YEdv94OnxAsD5AqAF7ycH2eJJ6j0JBjXWvEimHvQ
+  private-key: HtgNlJES3TjGC82hT5ulRvCQ6M02XnxFGn2squeYTm0
