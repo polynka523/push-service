@@ -32,15 +32,8 @@ public class SubscriptionController {
             return ResponseEntity.badRequest().build();
         }
 
-        Subscription subscription = new Subscription(
-                request.subscription().endpoint(),
-                new Subscription.Keys(
-                        request.subscription().keys().p256dh(),
-                        request.subscription().keys().auth()
-                )
-        );
-
-        webPushService.subscribe(subscription);
+        // Просто передаем DTO дальше в сервис
+        webPushService.subscribe(request);
         return ResponseEntity.ok().build();
     }
 
